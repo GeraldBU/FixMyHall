@@ -103,7 +103,3 @@ We will know it is working if:
 - *Assumption:* Students will report faults with the correct hall name and picture
 - *Open Question:* How long before you are attended to?
 - *Open Question:* Who is in charge of maintenance — school Works or an external company?
-
----
-
-This is ready to submit as your PRD. Do you want me to also make a short version for your presentation, or keep it like this?
